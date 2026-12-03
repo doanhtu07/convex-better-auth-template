@@ -1,10 +1,10 @@
 import { useQueryClient, useSuspenseQuery } from '@tanstack/react-query'
 import { convexQuery, useConvex } from '@convex-dev/react-query'
 import { api } from '@packages/convex/api'
-import styles from './auth-controls.module.css'
 import { authClient } from '@/utils/auth/auth-client'
 import { Button } from '@/components/button/button'
 import { CustomLink } from '@/components/custom-link/custom-link'
+import styles from './auth-controls.module.css'
 
 export const AuthControls = () => {
   const queryClient = useQueryClient()

@@ -2,10 +2,10 @@ import { useConvexMutation } from '@convex-dev/react-query'
 import { X } from 'lucide-react'
 import { api } from '@packages/convex/api'
 import { useMutation } from '@tanstack/react-query'
-import styles from './task.module.css'
-import type { DataModel } from '@packages/convex/dataModel'
 import { Button } from '@/components/button/button'
 import { getTestId } from '@/utils/test-ids'
+import styles from './task.module.css'
+import type { DataModel } from '@packages/convex/dataModel'
 
 type Props = {
   task: DataModel['tasks']['document']

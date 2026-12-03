@@ -9,14 +9,14 @@ import { TanStackDevtools } from '@tanstack/react-devtools'
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools'
 import { createServerFn } from '@tanstack/react-start'
 import { ConvexBetterAuthProvider } from '@convex-dev/better-auth/react'
-import globalCss from '../styles/global.css?url'
-import type { QueryClient } from '@tanstack/react-query'
 import '@/utils/i18n'
-import type { ConvexQueryClient } from '@convex-dev/react-query'
 import { ThemeProvider } from '@/providers/theme-provider'
 import { StoreProvider } from '@/providers/store-provider'
 import { getToken } from '@/utils/auth/auth-server'
 import { authClient } from '@/utils/auth/auth-client'
+import globalCss from '../styles/global.css?url'
+import type { QueryClient } from '@tanstack/react-query'
+import type { ConvexQueryClient } from '@convex-dev/react-query'
 
 // Get auth information for SSR using available cookies
 const getAuth = createServerFn({ method: 'GET' }).handler(async () => {
