@@ -27,7 +27,7 @@
     "@tanstack/react-router-ssr-query": "^1.167.3",
     "@tanstack/react-start": "^1.170.0",
     "@tanstack/router-plugin": "^1.170.0",
-    "@tanstack/router-ssr-query-core": "^1.169.3",
+    "@tanstack/router-ssr-query-core": "^1.169.4",
     "axios": "^1.21.1",
     "better-auth": "1.7.29",
     "clsx": "^2.1.1",

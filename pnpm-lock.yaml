@@ -231,8 +231,8 @@ importers:
         specifier: ^1.170.0
         version: 1.170.0(@tanstack/react-router@1.170.46(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.27.0)(rolldown@1.3.4)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.27.0)(jiti@2.7.0)(yaml@2.9.1))
       '@tanstack/router-ssr-query-core':
-        specifier: ^1.169.3
-        version: 1.169.3(@tanstack/query-core@5.108.4)(@tanstack/router-core@1.171.39)
+        specifier: ^1.169.4
+        version: 1.169.4(@tanstack/query-core@5.108.4)(@tanstack/router-core@1.171.39)
       axios:
         specifier: ^1.21.1
         version: 1.21.1(debug@4.4.3)
@@ -1578,6 +1578,13 @@ packages:
 
   '@tanstack/router-ssr-query-core@1.169.3':
     resolution: {integrity: sha512-0EE3mFa753mExMJEfWhZMi+EKViSLmZHoiYADZJzr5+2S/T4T12soHg8fMn67jCvDwL2dpd1mE7aL/XXzDPfhA==}
+    engines: {node: '>=20.19'}
+    peerDependencies:
+      '@tanstack/query-core': '>=5.102.0'
+      '@tanstack/router-core': '>=1.171.28'
+
+  '@tanstack/router-ssr-query-core@1.169.4':
+    resolution: {integrity: sha512-g7NFGlg4FDvsn0r0Z2EHPcYeS5Yq4ionWWm1W46TecO27yyn8Zvjq87xQFurT1wjQgLJQP1TFfM/tmX9BLUT5A==}
     engines: {node: '>=20.19'}
     peerDependencies:
       '@tanstack/query-core': '>=5.102.0'
@@ -5092,6 +5099,11 @@ snapshots:
       - unloader
 
   '@tanstack/router-ssr-query-core@1.169.3(@tanstack/query-core@5.108.4)(@tanstack/router-core@1.171.39)':
+    dependencies:
+      '@tanstack/query-core': 5.108.4
+      '@tanstack/router-core': 1.171.39
+
+  '@tanstack/router-ssr-query-core@1.169.4(@tanstack/query-core@5.108.4)(@tanstack/router-core@1.171.39)':
     dependencies:
       '@tanstack/query-core': 5.108.4
       '@tanstack/router-core': 1.171.39
